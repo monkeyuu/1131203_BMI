@@ -1,0 +1,16 @@
+## 忽略 Visual Studio 的暫存設定
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## 忽略編譯產生的成品與暫存資料夾 (最重要！)
+[Bb]in/
+[Oo]bj/
+
+## 忽略發布 (Publish) 產生的檔案
+publish/
+
+## 忽略外部套件
+packages/
