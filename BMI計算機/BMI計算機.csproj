@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{56DF1FB2-EB18-4D80-9355-0D5B8E64C641}</ProjectGuid>
+    <ProjectGuid>{5CA9E66A-697D-40D8-92E3-C2EF9543E7E6}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>BMI計算機</RootNamespace>
     <AssemblyName>BMI計算機</AssemblyName>
