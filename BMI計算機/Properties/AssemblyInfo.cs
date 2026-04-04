@@ -1,4 +1,4 @@
-using System.Reflection;
+﻿using System.Reflection;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // 下列 GUID 為專案公開 (Expose) 至 COM 時所要使用的 typelib ID
-[assembly: Guid("56df1fb2-eb18-4d80-9355-0d5b8e64c641")]
+[assembly: Guid("5ca9e66a-697d-40d8-92e3-c2ef9543e7e6")]
 
 // 組件的版本資訊由下列四個值所組成: 
 //
